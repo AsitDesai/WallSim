@@ -1,0 +1,145 @@
+{
+  "graph_id": "mirofish_4b6f1c7e669a49ab",
+  "entity_types": [
+    "SemiconductorCompany",
+    "CloudProvider",
+    "FinancialAnalyst",
+    "InvestmentFirm",
+    "Foundry",
+    "FintechInfluencer",
+    "RetailInvestor",
+    "CorporateExecutive",
+    "Person",
+    "Organization"
+  ],
+  "graph_name": "QLS_Test_World",
+  "simulation_context": "Analyze social media reactions to QuantumLeap Semiconductors AI chip news for investment signals",
+  "processed_files": {
+    "3ea21c4d2d791b95aced53c0902b5beaed0c27c35dafa9c858ad12ebf81f2e45": {
+      "path": "tests\\test1\\company_profile.md",
+      "name": "company_profile.md",
+      "size": 2333,
+      "episodes": 8,
+      "processed_at": "2026-06-01T11:55:06.125133+00:00"
+    },
+    "251eb3b6e50b85bbefcf6739fe960efa9c67a59257aef9faf94238decd685c7d": {
+      "path": "tests\\test1\\earnings_report_q4_2025.md",
+      "name": "earnings_report_q4_2025.md",
+      "size": 3119,
+      "episodes": 9,
+      "processed_at": "2026-06-01T11:55:29.296944+00:00"
+    },
+    "3fd2119d3ea94245f18ca512b5dabbcc8047e45d7d9694f850a9820a925d9994": {
+      "path": "tests\\test1\\market_analysis.md",
+      "name": "market_analysis.md",
+      "size": 2959,
+      "episodes": 9,
+      "processed_at": "2026-06-01T11:56:02.484324+00:00"
+    },
+    "641149f5e44201bfd4624310213c0025d6e5803dcce1dcae021e80be2d8456e8": {
+      "path": "tests\\test2\\daily_news_2026_05_18.md",
+      "name": "daily_news_2026_05_18.md",
+      "size": 3720,
+      "episodes": 14,
+      "processed_at": "2026-06-02T09:22:40.024748+00:00"
+    }
+  },
+  "entity_names": [
+    "10Y Treasury",
+    "@AISkeptic",
+    "@SemiAnalyst",
+    "@TechInvestorPro",
+    "AI Semiconductor Sector",
+    "AMD",
+    "AWS",
+    "Austin",
+    "Bernstein",
+    "Blackwell Ultra",
+    "Bloomberg",
+    "Cerebras",
+    "European Union",
+    "Financial Forums",
+    "Gold",
+    "Goldman Sachs",
+    "Google Cloud",
+    "Groq",
+    "Helion X1",
+    "Helion X2",
+    "Helion X2-Edge",
+    "Helion X3",
+    "Hsinchu County",
+    "India",
+    "Intel",
+    "JPMorgan",
+    "Japan",
+    "Management",
+    "Microsoft",
+    "Microsoft Azure",
+    "Morgan Stanley",
+    "NVIDIA",
+    "Oracle",
+    "Original Equipment Manufacturers",
+    "Philadelphia Semiconductor Index",
+    "Priya Nair",
+    "QLS",
+    "QuantumLeap Semiconductors",
+    "RISC-V IP portfolio",
+    "Reddit",
+    "Reuters",
+    "S&P 500",
+    "Saudi Arabia",
+    "Sequoia Capital",
+    "SoftBank Vision Fund",
+    "Street",
+    "TSMC",
+    "Taipei",
+    "Taiwan",
+    "Taiwan foundries",
+    "Tech investors",
+    "Tel Aviv",
+    "Twitter/X",
+    "VIX",
+    "Wedbush",
+    "fintech influencers",
+    "options traders",
+    "r/investing",
+    "r/stocks",
+    "r/wallstreetbets",
+    "uoia Capital"
+  ],
+  "master_profiles_path": "C:\\Users\\theNEWone\\Desktop\\Mirofish\\MiroFish\\pipeline_data\\master_profiles.json",
+  "current_simulation_id": "sim_3741e2824b9e",
+  "daily_runs": [
+    {
+      "simulation_id": "sim_b41b037440a3",
+      "date": "2026-05-18",
+      "dry_run": true,
+      "timestamp": "2026-05-18T13:20:34.249528+00:00"
+    },
+    {
+      "simulation_id": "sim_3741e2824b9e",
+      "date": "2026-06-02",
+      "dry_run": false,
+      "timestamp": "2026-06-02T11:14:23.350514+00:00"
+    }
+  ],
+  "last_run": "2026-06-02T11:14:23.350514+00:00",
+  "last_seed_event": {
+    "headline": "QuantumLeap Semiconductors shares plunge 18% pre-market after cutting Q2 guidance due to TSMC earthquake-related capacity shortages.",
+    "entities": [
+      "QuantumLeap Semiconductors",
+      "TSMC"
+    ],
+    "market_impact": "Sharp decline in QLS stock; broader semiconductor sector sell-off (SOX down 2.9%) as investors re-evaluate TSMC single-source dependency risks.",
+    "sentiment": "negative",
+    "keywords": [
+      "guidance cut",
+      "semiconductors",
+      "force majeure",
+      "supply chain",
+      "TSMC"
+    ]
+  },
+  "pre_run_profiles_path": "C:\\Users\\theNEWone\\Desktop\\Mirofish\\MiroFish\\pipeline_data\\pre_run_profiles.json",
+  "last_report_path": "C:\\Users\\theNEWone\\Desktop\\Mirofish\\MiroFish\\pipeline_data\\reports\\2026-06-02_report.md"
+}

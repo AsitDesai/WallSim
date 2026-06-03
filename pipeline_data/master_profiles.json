@@ -1,0 +1,583 @@
+{
+  "graph_id": "mirofish_4b6f1c7e669a49ab",
+  "total_nodes": 64,
+  "total_edges": 42,
+  "entities": [
+    {
+      "uuid": "fb0f7a95-1176-4314-a167-e339910f70d4",
+      "name": "Japan",
+      "labels": [
+        "Entity",
+        "Organization"
+      ],
+      "summary": "Initiating sovereign AI initiatives creating new state-funded demand pockets."
+    },
+    {
+      "uuid": "f3091c31-2126-408b-98e1-21e676f3f8b7",
+      "name": "Helion X2-Edge",
+      "labels": [
+        "Entity",
+        "ExtractedEntity"
+      ],
+      "summary": "Low-power Helion X2 variant for automotive and on-device inference; sampling to OEMs Q3 2026."
+    },
+    {
+      "uuid": "e89446fb-e917-4ed1-9de5-c9ddf1f1ee97",
+      "name": "Street",
+      "labels": [
+        "Entity",
+        "FinancialAnalyst"
+      ],
+      "summary": "Financial analysts expecting $275M revenue (+58% YoY) for QLS Q1 2026 earnings scheduled for May 22, 2026."
+    },
+    {
+      "uuid": "e8277bda-f995-4933-8ab1-105c0d2e6549",
+      "name": "Intel",
+      "labels": [
+        "Entity",
+        "SemiconductorCompany"
+      ],
+      "summary": "Intel operates in the Inference / CPU+GPU segment, with its Gaudi 3 gaining limited traction."
+    },
+    {
+      "uuid": "e07ab54e-f750-4775-99b1-b719bcca25fd",
+      "name": "Financial Forums",
+      "labels": [
+        "Entity",
+        "Organization"
+      ],
+      "summary": "As of March 2026, sentiment on financial forums regarding AI semiconductors is broadly bullish but increasingly bifurcated."
+    },
+    {
+      "uuid": "dff3cf0e-516b-48de-ae30-09295c9b4f0f",
+      "name": "Tech investors",
+      "labels": [
+        "Entity",
+        "RetailInvestor"
+      ],
+      "summary": "Tech investors on social media are rapidly repricing TSMC concentration risk across the AI chip sector."
+    },
+    {
+      "uuid": "d9062182-0ffc-4dc2-92cb-8289beb9cd4f",
+      "name": "10Y Treasury",
+      "labels": [
+        "Entity",
+        "ExtractedEntity"
+      ],
+      "summary": "10Y Treasury yield decreased by 4bps due to safe-haven flows."
+    },
+    {
+      "uuid": "d786155f-e386-424b-893c-8ee4b1952eda",
+      "name": "Taiwan foundries",
+      "labels": [
+        "Entity",
+        "Foundry"
+      ],
+      "summary": "Taiwan foundries, including TSMC, are critical to QLS shipment schedules; any shortages or geopolitical disruptions would directly impact them."
+    },
+    {
+      "uuid": "d65f21dc-fb28-4111-a3a0-8b6dc572afb2",
+      "name": "Tel Aviv",
+      "labels": [
+        "Entity",
+        "ExtractedEntity"
+      ],
+      "summary": "Location of a major R&D office for QuantumLeap Semiconductors."
+    },
+    {
+      "uuid": "d1bbb5a6-f031-466b-a653-13f9e6a8a9fd",
+      "name": "uoia Capital",
+      "labels": [
+        "Entity",
+        "InvestmentFirm"
+      ],
+      "summary": "Strategic investor in QLS with an 8% stake."
+    },
+    {
+      "uuid": "d10ac21d-343f-478c-9511-2cb8a8a6697e",
+      "name": "AWS",
+      "labels": [
+        "Entity",
+        "CloudProvider"
+      ],
+      "summary": "Hyperscale Cloud Partner that signed a multi-year supply agreement for Helion X2."
+    },
+    {
+      "uuid": "ce3d9ac1-ac8a-4bde-a7b8-32c78f7fc66d",
+      "name": "Helion X2",
+      "labels": [
+        "Entity",
+        "ExtractedEntity"
+      ],
+      "summary": "Second-generation AI inference chip using a 5nm TSMC node; launched Q2 2025 with 3x performance per watt compared to X1."
+    },
+    {
+      "uuid": "cdb6eada-3156-41a2-a618-841503d726b1",
+      "name": "India",
+      "labels": [
+        "Entity",
+        "Organization"
+      ],
+      "summary": "Initiating sovereign AI initiatives creating new state-funded demand pockets."
+    },
+    {
+      "uuid": "c5d53bc7-5abc-4437-b666-fbe2102a2ab9",
+      "name": "Bernstein",
+      "labels": [
+        "Entity",
+        "FinancialAnalyst"
+      ],
+      "summary": "Financial analysts who estimate QLS can reach $2B revenue by 2027, provided TSMC capacity holds and hyperscale demand continues."
+    },
+    {
+      "uuid": "c506ace6-085d-4fce-81d9-3d16927bf0e0",
+      "name": "Helion X3",
+      "labels": [
+        "Entity",
+        "ExtractedEntity"
+      ],
+      "summary": "Expected to tape out on TSMC's 2nm N2 node in Q4 2026; securing adequate capacity is critical for QLS."
+    },
+    {
+      "uuid": "bcc77e92-0126-4393-8d1c-34fce5ee8933",
+      "name": "@AISkeptic",
+      "labels": [
+        "Entity",
+        "FintechInfluencer"
+      ],
+      "summary": "Fintech influencer with 95K followers who argues that 'AI boom' narratives are fragile, citing how an earthquake in Taiwan affects the technology stack."
+    },
+    {
+      "uuid": "b578e8d5-d002-47d4-9303-e7c3b0e5db0c",
+      "name": "Bloomberg",
+      "labels": [
+        "Entity",
+        "Organization"
+      ],
+      "summary": "Bloomberg provided a news report on May 18, 2026, regarding QuantumLeap Semiconductors cutting its Q2 guidance."
+    },
+    {
+      "uuid": "b1f60418-8145-47c7-aa95-676cef758774",
+      "name": "Reddit",
+      "labels": [
+        "Entity",
+        "Organization"
+      ],
+      "summary": "Social media platform where reactions to QLS earnings were overwhelmingly positive."
+    },
+    {
+      "uuid": "b169c2ab-7dfa-4c19-a29c-f0a788be860d",
+      "name": "Morgan Stanley",
+      "labels": [
+        "Entity",
+        "FinancialAnalyst"
+      ],
+      "summary": "Maintains an Overweight rating with a price target of $155, citing a clean beat and an underappreciated licensing segment."
+    },
+    {
+      "uuid": "adcd79bd-1902-4708-9756-10535edb48c1",
+      "name": "Hsinchu County",
+      "labels": [
+        "Entity",
+        "ExtractedEntity"
+      ],
+      "summary": "Location of a magnitude 6.1 earthquake on May 14."
+    },
+    {
+      "uuid": "acf59b48-06f1-40dd-97ad-187c76208c2c",
+      "name": "QLS",
+      "labels": [
+        "Entity",
+        "SemiconductorCompany"
+      ],
+      "summary": "Semiconductor company focused on inference-optimized chips as a second-source alternative to NVIDIA. Reported FY 2025 revenue of $995M (+58% YoY). Analysts estimate $2B revenue by 2027."
+    },
+    {
+      "uuid": "ac597a82-4517-4e9c-964f-2877db581275",
+      "name": "@SemiAnalyst",
+      "labels": [
+        "Entity",
+        "FintechInfluencer"
+      ],
+      "summary": "Fintech influencer with 210K followers. Stated that the QLS guidance cut was predictable due to TSMC's fab concentration."
+    },
+    {
+      "uuid": "9bb01ff7-3143-4768-9b45-b41de92be343",
+      "name": "Sequoia Capital",
+      "labels": [
+        "Entity",
+        "InvestmentFirm"
+      ],
+      "summary": "Strategic investor with an 8% stake in QLS."
+    },
+    {
+      "uuid": "9717b35a-14c5-43a5-9645-970cae16dd31",
+      "name": "r/investing",
+      "labels": [
+        "Entity",
+        "Organization"
+      ],
+      "summary": "Reddit community that reacted overwhelmingly positively to QLS earnings, including a top post with 4,200 upvotes."
+    },
+    {
+      "uuid": "96288fe9-9da6-4f75-8fd7-c4496d9340cf",
+      "name": "Helion X1",
+      "labels": [
+        "Entity",
+        "ExtractedEntity"
+      ],
+      "summary": "First-generation AI inference chip using a 28nm TSMC node; shipping since Q3 2023."
+    },
+    {
+      "uuid": "95c4b403-af73-401a-9669-c76d019b2384",
+      "name": "Microsoft Azure",
+      "labels": [
+        "Entity",
+        "CloudProvider"
+      ],
+      "summary": "Hyperscale cloud provider conducting a build-out of GPU clusters for LLM training and inference."
+    },
+    {
+      "uuid": "8eeccec6-2398-48a8-9f56-a5db1af8f030",
+      "name": "Reuters",
+      "labels": [
+        "Entity",
+        "Organization"
+      ],
+      "summary": "Reuters provided a news report on May 18, 2026, regarding QuantumLeap Semiconductors cutting its Q2 guidance."
+    },
+    {
+      "uuid": "8503e68b-d31a-403a-b88f-b02793e3ecdd",
+      "name": "TSMC",
+      "labels": [
+        "Entity",
+        "Foundry"
+      ],
+      "summary": "Foundry providing 28nm and 5nm nodes for QuantumLeap Semiconductors' Helion chips."
+    },
+    {
+      "uuid": "82c30a5b-a443-4403-8401-a9ca087055a8",
+      "name": "r/wallstreetbets",
+      "labels": [
+        "Entity",
+        "Organization"
+      ],
+      "summary": "A Reddit community that is net-positive on QLS."
+    },
+    {
+      "uuid": "811bc3fe-4490-41b1-8da8-1b289ba4eafc",
+      "name": "SoftBank Vision Fund",
+      "labels": [
+        "Entity",
+        "InvestmentFirm"
+      ],
+      "summary": "Strategic investor with a 12% stake in QLS."
+    },
+    {
+      "uuid": "8043f16f-c5b1-4423-9a6a-da228eb6d2e4",
+      "name": "Cerebras",
+      "labels": [
+        "Entity",
+        "SemiconductorCompany"
+      ],
+      "summary": "Pre-IPO semiconductor company specializing in wafer-scale training with limited volume."
+    },
+    {
+      "uuid": "80041f2e-acf6-48a5-81e8-70db26527e94",
+      "name": "Oracle",
+      "labels": [
+        "Entity",
+        "CloudProvider"
+      ],
+      "summary": "Hyperscale Cloud Partner that signed a multi-year supply agreement for Helion X2."
+    },
+    {
+      "uuid": "7c1071f5-afa4-47b9-aea0-d2d43444f6fd",
+      "name": "JPMorgan",
+      "labels": [
+        "Entity",
+        "FinancialAnalyst"
+      ],
+      "summary": "Maintains a Neutral rating with a price target of $115, expressing caution regarding the path to profitability and customer concentration risk (AWS + Oracle = 55% of revenue)."
+    },
+    {
+      "uuid": "7be0d9e0-6895-4631-8331-e29db5e6889f",
+      "name": "r/stocks",
+      "labels": [
+        "Entity",
+        "Organization"
+      ],
+      "summary": "Reddit community that reacted overwhelmingly positively to QLS earnings, including a top post with 4,200 upvotes."
+    },
+    {
+      "uuid": "78da729e-cfb6-42fc-b46b-34915e78d991",
+      "name": "Taipei",
+      "labels": [
+        "Entity",
+        "ExtractedEntity"
+      ],
+      "summary": "Location of a major R&D office for QuantumLeap Semiconductors."
+    },
+    {
+      "uuid": "6f6bb67d-93f8-4b41-98f4-c36e673094c8",
+      "name": "Goldman Sachs",
+      "labels": [
+        "Entity",
+        "FinancialAnalyst"
+      ],
+      "summary": "Maintains a Buy rating and raised its price target by $12 to $162, noting a positive margin trajectory and X2-Edge design wins for 2027."
+    },
+    {
+      "uuid": "68f0c78b-135d-4909-8f5f-546b7129f2d2",
+      "name": "NVIDIA",
+      "labels": [
+        "Entity",
+        "SemiconductorCompany"
+      ],
+      "summary": "A semiconductor company whose H-series accelerators compete with QuantumLeap Semiconductors' Helion product line."
+    },
+    {
+      "uuid": "65466dc3-4363-48cf-963d-c208cc43959a",
+      "name": "Blackwell Ultra",
+      "labels": [
+        "Entity",
+        "ExtractedEntity"
+      ],
+      "summary": "NVIDIA product rumored to launch in Q3 2026; a delay would be bullish for QLS as customers may hold off on upgrades."
+    },
+    {
+      "uuid": "632f9bdb-3537-4a4a-a060-d11048788fa8",
+      "name": "TSMC",
+      "labels": [
+        "Entity",
+        "Foundry"
+      ],
+      "summary": "Sole manufacturing partner for QLS; QLS holds a 5nm capacity reservation through 2027."
+    },
+    {
+      "uuid": "5c5522a8-b398-43f7-8449-1822d34dc3ea",
+      "name": "Groq",
+      "labels": [
+        "Entity",
+        "SemiconductorCompany"
+      ],
+      "summary": "Privately held semiconductor company specializing in Inference (LPU) for niche ultra-low-latency use cases."
+    },
+    {
+      "uuid": "5af1f75a-ee4d-48e1-a747-fa903b6ab4a4",
+      "name": "QuantumLeap Semiconductors",
+      "labels": [
+        "Entity",
+        "SemiconductorCompany"
+      ],
+      "summary": "Founded in 2018 and headquartered in Austin, Texas, QLS (ticker: QLS) is a fabless semiconductor company designing high-performance AI inference chips. Its flagship Helion series targets data center and edge computing markets."
+    },
+    {
+      "uuid": "5539d1f3-2389-43d0-ae0e-d47f67a81366",
+      "name": "Austin",
+      "labels": [
+        "Entity",
+        "ExtractedEntity"
+      ],
+      "summary": "Headquarters and major R&D office for QuantumLeap Semiconductors."
+    },
+    {
+      "uuid": "52d6fa65-1742-4745-bee5-be16e638cde7",
+      "name": "options traders",
+      "labels": [
+        "Entity",
+        "RetailInvestor"
+      ],
+      "summary": ""
+    },
+    {
+      "uuid": "510d507a-d5cc-4e5b-834d-4c297b226e86",
+      "name": "Wedbush",
+      "labels": [
+        "Entity",
+        "FinancialAnalyst"
+      ],
+      "summary": "Financial analyst with a high price target of $195 for QLS as of April 2026."
+    },
+    {
+      "uuid": "4f9a900a-2cee-4873-b776-523d3ddac0c5",
+      "name": "S&P 500",
+      "labels": [
+        "Entity",
+        "ExtractedEntity"
+      ],
+      "summary": "S&P 500 futures were down 0.4%, reflecting a general risk-off tone."
+    },
+    {
+      "uuid": "491ebdba-9a22-4b8a-a635-80f88d3cce44",
+      "name": "Taiwan",
+      "labels": [
+        "Entity",
+        "ExtractedEntity"
+      ],
+      "summary": "Location of an earthquake that contributed to instability in the AI technology stack and affected TSMC."
+    },
+    {
+      "uuid": "44158629-0a57-4bf4-b3a9-8312ac70acbf",
+      "name": "AMD",
+      "labels": [
+        "Entity",
+        "SemiconductorCompany"
+      ],
+      "summary": "A semiconductor company whose MI-series accelerators compete with QuantumLeap Semiconductors' Helion product line."
+    },
+    {
+      "uuid": "4183663a-c3f8-4826-b4d9-b53981a71e2f",
+      "name": "NVIDIA",
+      "labels": [
+        "Entity",
+        "SemiconductorCompany"
+      ],
+      "summary": "Semiconductor company and primary source for high-FLOPS workloads; QLS positions itself as a second-source alternative to NVIDIA for power-efficient inference."
+    },
+    {
+      "uuid": "3f887456-3406-4170-93cc-47a768ad6edc",
+      "name": "Priya Nair",
+      "labels": [
+        "Entity",
+        "CorporateExecutive"
+      ],
+      "summary": "CEO of QuantumLeap Semiconductors. She expects the company to reach operating profitability in Q3 2026."
+    },
+    {
+      "uuid": "39fa2bd3-e35f-4700-a56b-c412cf454514",
+      "name": "European Union",
+      "labels": [
+        "Entity",
+        "Organization"
+      ],
+      "summary": "Initiating sovereign AI initiatives creating new state-funded demand pockets."
+    },
+    {
+      "uuid": "35b28ab4-5b54-4343-8927-7e71dfafe416",
+      "name": "Gold",
+      "labels": [
+        "Entity",
+        "ExtractedEntity"
+      ],
+      "summary": "Gold increased by 0.6% due to safe-haven flows."
+    },
+    {
+      "uuid": "3369b4d9-1c76-4493-92ca-e71c72130d24",
+      "name": "Saudi Arabia",
+      "labels": [
+        "Entity",
+        "Organization"
+      ],
+      "summary": "Initiating sovereign AI initiatives creating new state-funded demand pockets."
+    },
+    {
+      "uuid": "3082c89a-222e-47fd-9e97-24a8ed320b9b",
+      "name": "Twitter/X",
+      "labels": [
+        "Entity",
+        "Organization"
+      ],
+      "summary": "Social media platform where #QuantumLeap trended briefly and retail sentiment was positive."
+    },
+    {
+      "uuid": "293dba9e-508a-4ab7-b205-fadd82b0d522",
+      "name": "Google Cloud",
+      "labels": [
+        "Entity",
+        "CloudProvider"
+      ],
+      "summary": "Hyperscale cloud provider conducting a build-out of GPU clusters for LLM training and inference."
+    },
+    {
+      "uuid": "2875d4d4-7851-4cbd-9d95-80452a544ea5",
+      "name": "fintech influencers",
+      "labels": [
+        "Entity",
+        "FintechInfluencer"
+      ],
+      "summary": "Influencers on Twitter/X calling QLS \"the next breakout AI semiconductor story.\"}, {"
+    },
+    {
+      "uuid": "25d5498f-ed29-49ce-bac5-9220cc145310",
+      "name": "@TechInvestorPro",
+      "labels": [
+        "Entity",
+        "FintechInfluencer"
+      ],
+      "summary": "Fintech influencer with 180K followers. Buying QLS pre-market, viewing the current dip as temporary with a real H2 recovery."
+    },
+    {
+      "uuid": "24272922-300c-4ca9-9582-8995a6a57d27",
+      "name": "VIX",
+      "labels": [
+        "Entity",
+        "ExtractedEntity"
+      ],
+      "summary": "VIX was 19.4, up 2.1 on the day."
+    },
+    {
+      "uuid": "1fad2a47-ed07-43e9-8225-309d8f596d98",
+      "name": "RISC-V IP portfolio",
+      "labels": [
+        "Entity",
+        "ExtractedEntity"
+      ],
+      "summary": "Generated $12M in revenue in its first quarter of licensing."
+    },
+    {
+      "uuid": "1e9251f4-1506-4489-aaa7-46467d0c207f",
+      "name": "QLS",
+      "labels": [
+        "Entity",
+        "SemiconductorCompany"
+      ],
+      "summary": "QuantumLeap Semiconductors (ticker: QLS) is a fabless semiconductor company founded in 2018 in Austin, Texas. It designs AI inference chips, including the Helion series, and employs 4,200 people as of Q1 2026."
+    },
+    {
+      "uuid": "15956aa5-ef74-47af-9180-54bc8d7de8d4",
+      "name": "Microsoft",
+      "labels": [
+        "Entity",
+        "CloudProvider"
+      ],
+      "summary": "A hyperscaler that guided for moderated 2026 spending growth of +35%, compared to +55% in 2025."
+    },
+    {
+      "uuid": "13ae9d20-6aba-4139-bcb2-05c9a8ad831e",
+      "name": "Management",
+      "labels": [
+        "Entity",
+        "CorporateExecutive"
+      ],
+      "summary": "Management noted that QLS is \"win-rate positive\" versus AWS's silicon for third-party model inference and that TSMC 5nm allocation is fully booked through mid-2026."
+    },
+    {
+      "uuid": "0a6d0110-84fc-40b3-8127-230cff67e1b5",
+      "name": "AI Semiconductor Sector",
+      "labels": [
+        "Entity",
+        "ExtractedEntity"
+      ],
+      "summary": "Global AI infrastructure spending is forecast to reach $310B in 2026, up from $210B in 2025, driven by hyperscale build-outs, enterprise production deployment, and sovereign AI initiatives."
+    },
+    {
+      "uuid": "09603720-d1a7-47d7-bb2b-262b1dd917c0",
+      "name": "Philadelphia Semiconductor Index",
+      "labels": [
+        "Entity",
+        "ExtractedEntity"
+      ],
+      "summary": "The Philadelphia Semiconductor Index (SOX) was down 2.9% pre-market."
+    },
+    {
+      "uuid": "0257e165-f706-48ee-803c-213c23c920f1",
+      "name": "Original Equipment Manufacturers",
+      "labels": [
+        "Entity",
+        "Organization"
+      ],
+      "summary": ""
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+Which specific NSE/BSE listed companies in the consumer durables space will see the sharpest revenue spike in the first 90 days, and which will miss the window due to supply chain lag?
+Between Maruti, Tata Motors, Hero MotoCorp, and Bajaj Auto — rank order their CPC sensitivity and explain which segments within each company capture the most arrears money.
+Does the RBI rate hike triggered by CPC inflation end up making housing finance companies net losers despite being consensus picks as beneficiaries?
+Which paint and home improvement companies — Asian Paints, Berger, Kansai, Pidilite — are best positioned for the Tier-2/3 renovation wave from the state-lag phase specifically?
+Model the SIP registration growth curve month by month for the 24-month window and identify which AMCs — Mirae, SBI MF, HDFC AMC, Nippon — capture disproportionate inflows from the government employee cohort.
+Does Titan gain or lose market share relative to unorganised jewellers in the arrears window, and how does the sovereign gold bond alternative affect their physical retail volumes?
+Which PSU banks vs private banks come out ahead when the arrears liquidity surge hits and then exits — and what happens to their NIM in that transition window?
+Rank the top 10 FMCG companies by their exposure to the premiumisation wave, separating urban arrears phase from the rural state-lag phase.
+Which infrastructure and capital goods companies are most at risk from the capex crowding-out effect if the fiscal deficit breaches 5.5%?
+Model the FII vs DII behaviour divergence in the 6 months post-implementation — which sectors see FII selling while domestic retail is buying?
+Which telecom companies benefit from plan upgrades and device financing, and is the revenue impact material enough to move their stock or just noise?
+In the real estate sector, separate the affordable housing developers from premium developers — which specific listed companies are positioned for the 30–60 lakh ticket size surge?
+Does the EV sector net benefit or net lose from CPC-driven auto demand, given that arrears money disproportionately flows to ICE entry-level vehicles?
+Which healthcare and hospital chains see measurable OPD and elective procedure volume growth, and does CGHS utilisation increase in ways that pressure government health budgets?
+Identify the three sectors where consensus is most wrong — where the market will price in CPC benefit but the actual financial impact on listed companies is negligible or negative.
+How does the private sector IT industry — Infosys, TCS, Wipro — perform relative to the broader market during the CPC window, given zero direct benefit and potential wage contagion pressure?
+Which quick commerce and organised retail players — Zomato, Swiggy Instamart, DMart, Reliance Retail — capture incremental discretionary spend, and what is the ticket size and frequency shift in government employee ordering behaviour?
+Build the bear case for the one sector that looks like the clearest winner on paper but has a structural reason to underperform over the full 24-month window.
